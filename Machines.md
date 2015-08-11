@@ -1,0 +1,1 @@
+Machines play an important role during crafting in DNVM. They are involved in making nearly every part of the crafting process.
